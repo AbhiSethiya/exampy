@@ -441,6 +441,136 @@ const subjectsData = [
         ]
       }
     ]
+  },
+  {
+    id: "nlp",
+    label: "Natural Language Processing",
+    theme: { primary: "#185FA5", bg: "#E6F1FB20" },
+    units: [
+      {
+        unit: 1, title: "Unit 1", sub: "NLP Foundations · Formal vs Natural · Ambiguity",
+        questions: [
+          { q: "Differentiate between Human (Natural) Language and Formal Language with examples and applications.", freq: "must", marks: [3,4,6] },
+          { q: "Explain ambiguity in NLP (lexical, syntactic, semantic) with examples, why it is a major challenge, and methods/context to resolve it.", freq: "must", marks: [2,6] },
+          { q: "Discuss the main approaches of NLP: Rule-based (with example), Statistical, and Hybrid approaches.", freq: "must", marks: [2,6] },
+          { q: "Define Finite State Automata (FSA) and explain its primary role in NLP.", freq: "high", marks: [2,6] },
+          { q: "Discuss the role and types of knowledge in NLP (phonological, morphological, syntactic, semantic, pragmatic) with examples and impact on computational models.", freq: "high", marks: [4,5] },
+          { q: "Define Natural Language Processing (NLP) and NLU. Elaborate on NLP's significance in computational linguistics & AI, and describe how a typical NLP system is organized (with diagram).", freq: "high", marks: [5] },
+          { q: "What is the difference between the Sapir-Whorf hypothesis and linguistic relativity?", freq: "low", marks: [7] },
+          { q: "What are the differences between assembling and navigating in NLP / language processing?", freq: "low", marks: [7] }
+        ]
+      },
+      {
+        unit: 2, title: "Unit 2", sub: "Tokenization · Morphology · FST · POS Tagging",
+        questions: [
+          { q: "Define tokenization and text pre-processing in NLP. Outline their processes, advantages, and disadvantages.", freq: "must", marks: [2,3,8] },
+          { q: "Discuss the process of Part-of-Speech (POS) tagging in NLP — methodologies, backoff techniques, applications, and significance.", freq: "must", marks: [1,8] },
+          { q: "Differentiate between inflectional and derivational morphology, compare their computational handling, and analyze challenges in morphologically rich languages (Arabic, Finnish, Hindi).", freq: "high", marks: [4,6] },
+          { q: "Explain Finite State Transducer (FST) and its applications in NLP (morphological parsing, speech recognition).", freq: "high", marks: [1,6] },
+          { q: "What is the primary purpose of stemming and lemmatization in text pre-processing? Differentiate between them with examples.", freq: "med", marks: [2] },
+          { q: "Explain the ENGTWOL tagger's two-stage architecture (lexical transducer + constraint grammar) and why it is more powerful than simple disambiguation rules.", freq: "med", marks: [6] },
+          { q: "Discuss various feature extraction techniques in NLP (BoW, TF-IDF, N-grams, Word2Vec/Embeddings).", freq: "med", marks: [6] },
+          { q: "What is the difference between morphosyntactic annotation and part-of-speech tagging?", freq: "low", marks: [6] },
+          { q: "Explain lexicon, lexeme, and the semantic/lexical relations between lexemes (synonymy, antonymy, hyponymy, meronymy, homonymy, polysemy).", freq: "low", marks: [5] },
+          { q: "Describe open class words and closed class words with examples. Also identify phrase types (e.g., 'important to Bill', 'looked up the tree').", freq: "low", marks: [2,3] },
+          { q: "What is a Corpus (and its plural forms)? How does corpus creation help in NLP tasks?", freq: "low", marks: [1,4] }
+        ]
+      },
+      {
+        unit: 3, title: "Unit 3", sub: "Speech Processing · Phonetics · Spelling & Edit Distance",
+        questions: [
+          { q: "Explain speech processing and Automatic Speech Recognition (ASR) with examples, fundamental principles of phonetics, and why IPA is necessary.", freq: "must", marks: [2,3,4] },
+          { q: "What are spelling errors and their types (non-word vs real-word / typographic, cognitive, phonetic)? Explain how probabilistic models and context handle spelling errors.", freq: "must", marks: [1,4,6] },
+          { q: "Differentiate between phonetics and phonology with examples.", freq: "high", marks: [4] },
+          { q: "Explain the human speech production system with a neat diagram and functions of each vocal organ (lungs/diaphragm, larynx/vocal cords, vocal tract).", freq: "high", marks: [6] },
+          { q: "Explain Minimum Edit Distance (Levenshtein Distance) and calculate the MED matrix step-by-step for 'flaw' and 'lawn' (and 'intent' vs 'execute').", freq: "high", marks: [1,6,7] },
+          { q: "Analyze the Bayesian / Noisy Channel method in NLP: posterior probability, modeling pronunciation variation P(Pronunciation|Word), and differences from Bayesian spelling correction.", freq: "high", marks: [1,6,7] }
+        ]
+      },
+      {
+        unit: 4, title: "Unit 4", sub: "N-grams · Smoothing · Entropy · Parsing",
+        questions: [
+          { q: "Explain N-gram language models (Unigram, Bigram, Trigram), their statistical significance, drawbacks of higher-order N-grams, and word sequence prediction.", freq: "must", marks: [1,5,6] },
+          { q: "What is the zero-frequency problem in N-gram models? Explain Smoothing (Add-One / Laplace vs Good-Turing smoothing) and why Good-Turing performs better.", freq: "must", marks: [1,4,6] },
+          { q: "Calculate all bigrams and trigrams with their frequencies for the sentence: 'The cat sat on the mat.'", freq: "high", marks: [6] },
+          { q: "Differentiate between smoothing and backoff techniques. Explain Simple Backoff vs Katz Backoff for Trigram models with a failure scenario.", freq: "high", marks: [4,6] },
+          { q: "Define Entropy and Perplexity in language modeling. Derive the entropy formula, explain its significance, and prove why a trigram model's cross-entropy cannot be lower than true entropy.", freq: "high", marks: [2,4,6] },
+          { q: "Compare the Treebank Search parsing approach and the PCFG (Probabilistic Context-Free Grammar) approach.", freq: "low", marks: [2] },
+          { q: "Explain the Cocke–Kasami–Younger (CYK) parsing algorithm and derive its time complexity O(N³·|G|) for a CFG in Chomsky Normal Form. Also describe Augmented Grammar.", freq: "low", marks: [2,8] }
+        ]
+      },
+      {
+        unit: 5, title: "Unit 5", sub: "WSD · Classification · Sentiment · Machine Translation",
+        questions: [
+          { q: "What is text classification? Explain its methodologies (including Naive Bayes and its independence assumption), significance, and examples.", freq: "must", marks: [4,5] },
+          { q: "Explain Sentiment Analysis — methodologies, challenges (negations, sarcasm), applications, and importance. Also contrast it with Factoid Question Answering (IR + reading comprehension).", freq: "must", marks: [1,5,6] },
+          { q: "What is word ambiguity and Word Sense Disambiguation (WSD)? Describe supervised and unsupervised WSD methods, plus cross-lingual and domain-specific challenges & solutions.", freq: "high", marks: [2,4,6] },
+          { q: "Define Machine Translation and its methodologies. Compare Statistical Machine Translation (SMT: phrase tables & feature engineering) with Neural Machine Translation (NMT: Encoder-Decoder & context vector).", freq: "high", marks: [2,5,6] },
+          { q: "Differentiate between Generative vs Discriminative models and Binary vs Multi-class classifiers in NLP.", freq: "low", marks: [1,5] },
+          { q: "Distinguish between Semantics, Pragmatics, and Discourse, and explain basic concepts and issues in natural language semantics.", freq: "low", marks: [6,8] }
+        ]
+      }
+    ]
+  },
+  {
+    id: "eda",
+    label: "Exploratory Data Analysis",
+    theme: { primary: "#2E7D32", bg: "#E8F5E920" },
+    units: [
+      {
+        unit: 1, title: "Unit 1", sub: "Data Fundamentals · Classification · Sampling",
+        questions: [
+          { q: "Define data and state its importance in business and analytics, with examples of statistics in different business scenarios.", freq: "must", marks: [2] },
+          { q: "Classify data based on different parameters/observation (Quantitative vs Qualitative, Nominal/Ordinal/Interval/Ratio, Panel & TSCS) with examples.", freq: "must", marks: [4,5] },
+          { q: "Compare population, small samples, and large samples in EDA and business analytics, and discuss types of statistics (descriptive & inferential) with real-world applications.", freq: "must", marks: [3,6] },
+          { q: "How is Exploratory Data Analysis performed on structured, semi-structured, and unstructured data?", freq: "high", marks: [5] },
+          { q: "Explain how a frequency distribution is constructed and interpret its significance in analyzing data with a suitable example.", freq: "high", marks: [6] }
+        ]
+      },
+      {
+        unit: 2, title: "Unit 2", sub: "EDA Assumptions · Classical vs Bayesian · Workflow",
+        questions: [
+          { q: "What are the basic assumptions of EDA (randomness, fixed location, fixed variation, fixed distribution) and why are they needed?", freq: "must", marks: [2] },
+          { q: "Differentiate between EDA, Classical Analysis, and Bayesian Analysis with suitable examples.", freq: "must", marks: [6,8] },
+          { q: "What are the different techniques to test the assumptions involved in EDA (graphical vs quantitative tests), and what are their strengths and weaknesses?", freq: "high", marks: [8] },
+          { q: "Explain how bidimensional and multidimensional graphical representations help in data exploration.", freq: "high", marks: [4] },
+          { q: "Draw and explain an EDA workflow for a dataset, highlighting assumption checks, graphical exploration, and parameter analysis.", freq: "high", marks: [6] }
+        ]
+      },
+      {
+        unit: 3, title: "Unit 3", sub: "Data Quality · Missing Data · Outliers · Correlations",
+        questions: [
+          { q: "Describe types of missing data (MCAR, MAR, MNAR), their significance in EDA, and techniques for handling/imputing missing numerical and non-numerical data.", freq: "must", marks: [4,7] },
+          { q: "What is an autocorrelation plot? Explain with a diagram and describe autoregressive correlation.", freq: "must", marks: [2,7] },
+          { q: "Explain moderate correlation, strong correlation, and sinusoidal correlation (periodic patterns) with diagrams and comparison.", freq: "must", marks: [6,7] },
+          { q: "What are the key issues related to data access in EDA (privacy, permissions, siloed/disparate formats, volume, latency)?", freq: "high", marks: [3] },
+          { q: "Describe a step-by-step workflow for detecting and handling outliers, high-leverage points, and noisy data during EDA.", freq: "high", marks: [6] }
+        ]
+      },
+      {
+        unit: 4, title: "Unit 4", sub: "Graphical Representations · Histograms · Distribution Plots",
+        questions: [
+          { q: "Define the significance of graphical representation of data and characteristics of exploratory graphs.", freq: "must", marks: [1,2] },
+          { q: "Define a histogram and construct one for the 'Sit-ups in 1 Minute' frequency table (0-9:10, 10-19:8, 20-29:9, 30-39:6, 40+:2).", freq: "must", marks: [4] },
+          { q: "Explain Weibull Plot and its importance in manufacturing industry production and reliability analysis.", freq: "must", marks: [6] },
+          { q: "Draw and describe the interpretation of a bimodal histogram and a symmetric histogram with suitable examples.", freq: "high", marks: [4] },
+          { q: "Make a stem-and-leaf plot for the ACT test scores (26, 28, 32, 19, 23, 24, 31) and explain the steps used.", freq: "high", marks: [6] },
+          { q: "Compare Normal Probability Plot, Probability Plot Correlation Coefficient (PPCC) Plot, and Q-Q Plot for assessing normality, with diagrams and examples.", freq: "high", marks: [6] },
+          { q: "Explain Tree Maps and Heat Maps and their use in summarizing large datasets.", freq: "high", marks: [6] },
+          { q: "How do you find percentiles from a Normal Distribution (e.g., 85th percentile IQ score given mean = 100 and SD = 15)?", freq: "low", marks: [1] }
+        ]
+      },
+      {
+        unit: 5, title: "Unit 5", sub: "Bivariate Analysis · Association · Rank Correlations",
+        questions: [
+          { q: "Define the importance of bivariate distribution analysis, scatter plots, causal interpretations, and the effect of introducing a third variable.", freq: "must", marks: [4,5] },
+          { q: "How do you measure association between mixed combinations of numerical, ordinal, and nominal variables?", freq: "must", marks: [5] },
+          { q: "Explain Spearman Rank correlation and compare it with Kendall's Tau in measuring ordinal variable relationships.", freq: "high", marks: [2,6] },
+          { q: "Write a short note on Chi-Square calculations and the Phi Coefficient with formulas and interpretation.", freq: "high", marks: [5] },
+          { q: "Analyze a real-life EDA dataset with multiple variable types (numerical, ordinal, nominal) and describe the insights derived from correlations and associations.", freq: "high", marks: [6] }
+        ]
+      }
+    ]
   }
 ];
 
